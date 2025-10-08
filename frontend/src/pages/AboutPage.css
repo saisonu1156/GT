@@ -1,0 +1,141 @@
+    @font-face {
+    font-family: Exo;
+    src: url("./fonts/Exo2.0-Medium.otf");
+  }
+  
+  .main {
+    width: 100%;
+    height:10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(235, 71, 71, 0.527);
+    gap: 25px;
+  }
+  
+  .profile-card {
+    position: relative;
+    font-family: sans-serif;
+    width: 220px;
+    height: 220px;
+    background: #f39090;
+    padding: 30px;
+    border-radius: 50%;
+    box-shadow: 0 0 22px #3336;
+    transition: 0.6s;
+  }
+  
+  .profile-card:hover {
+    border-radius: 10px;
+    height: 260px;
+  }
+  
+  .profile-card .img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: 0.6s;
+    z-index: 99;
+  }
+  
+  .profile-card:hover .img {
+    transform: translateY(-60px);
+  }
+  
+  .img img {
+    width: 100%;
+    border-radius: 50%;
+    box-shadow: 0 0 22px #3336;
+    transition: 0.6s;
+  }
+  
+  .profile-card:hover img {
+    border-radius: 10px;
+  }
+  
+  .caption {
+    text-align: center;
+    transform: translateY(-80px);
+    opacity: 0;
+    transition: 0.6s;
+  }
+  
+  .profile-card:hover .caption {
+    opacity: 1;
+  }
+  
+  .caption h3 {
+    font-size: 21px;
+    font-family: sans-serif;
+  }
+  
+  .caption p {
+    font-size: 15px;
+    color:rgba(240, 65, 12, 0.527);
+    font-family: sans-serif;
+    margin: 2px 0 9px 0;
+  }
+  
+  .caption .social-links a {
+    color: #333;
+    margin-right: 15px;
+    font-size: 21px;
+    transition: 0.6s;
+  }
+  
+  .social-links a:hover {
+    color:rgba(250, 70, 15, 0.527);
+  }
+
+  @media (max-width: 480px) {
+    .profile-card {
+      width: 100%;
+    }
+  
+    .section-title {
+      font-size: 1rem;
+    }
+    .main {
+        width: 100%;
+        height:3rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color:rgba(235, 71, 71, 0.527);
+        gap: 7px;
+      }
+      .profile-card {
+        position: relative;
+        font-family: sans-serif;
+        width: 120px;
+        height: 120px;
+        background: #f39090;
+        padding:15px;
+        border-radius: 50%;
+        box-shadow: 0 0 33px #3336;
+        transition: 0.6s;
+      }
+      .profile-card:hover .img {
+        transform: translateY(-1px);
+      }
+      .profile-card:hover {
+        border-radius: 10px;
+        height: 200px;
+      }
+      .caption p {
+        font-size: 10px;
+        color:rgba(240, 65, 12, 0.527);
+        font-family: sans-serif;
+        margin: 1px 0 3px 0;
+      }
+      .caption .social-links a {
+        color: #333;
+        margin-right: 7px;
+        font-size: 19px;
+        transition: 0.6s;
+      }
+      .caption h3 {
+        font-size: 11px;
+        font-family: sans-serif;
+      }
+  }

@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@plugin "daisyui";
+/* Default Light Theme */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333;
+    --primary-color: #1e40af; /* Blue */
+  }
+  
+  /* Dark Theme */
+  [data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --primary-color: #4f46e5; /* Purple */
+  }
+  
+  /* Apply Global Styles */
+  body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+  }
+  
